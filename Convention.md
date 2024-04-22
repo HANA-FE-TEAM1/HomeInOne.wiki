@@ -10,9 +10,9 @@
      - `utils`: 유틸리티 함수 또는 상수
 
 2. **네이밍 컨벤션**:
-   - 파일 및 폴더명은 소문자와 하이픈(-) 사용 (예: `header-component.js`, `home-page.js`)
+   - 파일 및 폴더명은 소문자와 하이픈(-) 사용 (예: `header_component.js`, `home_page.js`)
    - 컴포넌트 파일명은 PascalCase로 작성 (예: `HeaderComponent.js`)
-   - CSS 클래스명은 BEM(Block Element Modifier) 또는 CSS 모듈을 사용하여 유지 (예: `.header`, `.header__logo`, `.header--fixed`)
+   - CSS 클래스명은 BEM(Block Element Modifier) 또는 CSS 모듈을 사용하여 유지 (예:`.header-fixed`)
 
 3. **코딩 스타일**:
    - 들여쓰기는 2 또는 4 스페이스 사용
@@ -43,5 +43,3 @@
 
 10. **성능**:
     - 코드와 리소스를 최적화하여 로딩 시간을 최소화하고 성능을 향상
-
-이러한 컨벤션을 준수함으로써 프로젝트의 가독성, 유지 보수성 및 협업이 용이해질 것입니다. 이 가이드에 따라 프로젝트를 진행해 주시기 바랍니다.
