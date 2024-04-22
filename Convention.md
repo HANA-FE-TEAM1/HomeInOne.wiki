@@ -2,16 +2,16 @@
 프론트엔드 미니 프로젝트 컨벤션 가이드
 
 * 폴더 구조:
-src: 모든 소스 코드 및 리소스를 포함하는 디렉토리<br>
-components: 재사용 가능한 컴포넌트<br>
-pages: 각 페이지 컴포넌트<br>
-styles: CSS 파일 또는 SCSS 모듈<br>
-assets: 이미지, 폰트 및 기타 리소스<br>
-utils: 유틸리티 함수 또는 상수<br>
-네이밍 컨벤션:<br>
-파일 및 폴더명은 소문자와 하이픈(-) 사용 (예: header-component.js, home-page.js)<br>
-컴포넌트 파일명은 PascalCase로 작성 (예: HeaderComponent.js)<br>
-CSS 클래스명은 BEM(Block Element Modifier) 또는 CSS 모듈을 사용하여 유지 (예: .header, .header__logo, .header--fixed)<br>
+* src: 모든 소스 코드 및 리소스를 포함하는 디렉토리<br>
+* components: 재사용 가능한 컴포넌트<br>
+* pages: 각 페이지 컴포넌트<br>
+* styles: CSS 파일 또는 SCSS 모듈<br>
+* assets: 이미지, 폰트 및 기타 리소스<br>
+* utils: 유틸리티 함수 또는 상수<br>
+* 네이밍 컨벤션:<br>
+* 파일 및 폴더명은 소문자와 하이픈(-) 사용 (예: header_component.js, home_page.js)<br>
+* 컴포넌트 파일명은 PascalCase로 작성 (예: HeaderComponent.js)<br>
+* CSS 클래스명은 (header--fixed)<br>
 코딩 스타일:<br>
 들여쓰기는 2 또는 4 스페이스 사용<br>
 코드 라인의 길이는 80자 이하로 유지<br>
